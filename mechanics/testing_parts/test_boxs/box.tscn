@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://rk60cocy6aro"]
+
+[ext_resource type="PackedScene" uid="uid://3fbcunsdfcn1" path="res://mechanics/user_parts/player/player.tscn" id="1_juci5"]
+
+[node name="box" type="Node2D" unique_id=768596903]
+
+[node name="Player" parent="." unique_id=926277282 instance=ExtResource("1_juci5")]
