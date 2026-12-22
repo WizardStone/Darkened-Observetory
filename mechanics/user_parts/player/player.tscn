@@ -9,23 +9,23 @@ size = Vector2(4, 4)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dhts4"]
 size = Vector2(6, 9)
 
-[node name="Player" type="CharacterBody2D" unique_id=926277282]
+[node name="player" type="CharacterBody2D" unique_id=926277282]
 script = ExtResource("1_djm8b")
 
-[node name="Head_Collide" type="CollisionShape2D" parent="." unique_id=694367877]
+[node name="head_collide" type="CollisionShape2D" parent="." unique_id=694367877]
 position = Vector2(0, -2)
 shape = SubResource("RectangleShape2D_caoqd")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=447026034]
+[node name="body_collide" type="CollisionShape2D" parent="." unique_id=447026034]
 position = Vector2(0, 4.5)
 shape = SubResource("RectangleShape2D_dhts4")
 
-[node name="Head_Texture" type="Sprite2D" parent="." unique_id=1675109904]
+[node name="head_texture" type="Sprite2D" parent="." unique_id=1675109904]
 position = Vector2(0, -2)
 scale = Vector2(0.03125, 0.03125)
 texture = ExtResource("2_tkxaq")
 
-[node name="Body_Texture" type="Sprite2D" parent="." unique_id=911581619]
+[node name="body_texture" type="Sprite2D" parent="." unique_id=911581619]
 position = Vector2(0, 4.5)
 scale = Vector2(0.046875, 0.0703125)
 texture = ExtResource("2_tkxaq")
