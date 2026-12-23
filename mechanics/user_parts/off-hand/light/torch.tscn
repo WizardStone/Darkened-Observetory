@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cceistgro0hfv"]
+
+[node name="Torch" type="Node2D" unique_id=808540748]
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1275469078]
