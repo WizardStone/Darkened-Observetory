@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="sword_configurations" format=3 uid="uid://dms2iu205lai1"]
+[gd_resource type="Resource" script_class="SwordConfigurations" format=3 uid="uid://dms2iu205lai1"]
 
 [ext_resource type="Script" uid="uid://ohqbf5rwbd1m" path="res://resources/player/hand/on-hand/swords/sword_template.gd" id="1_w4dty"]
 

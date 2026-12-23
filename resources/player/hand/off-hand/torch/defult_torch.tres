@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="TorchConfig" format=3 uid="uid://d2hgmu5wo7o88"]
+
+[ext_resource type="Script" uid="uid://bjfurtmcb04dq" path="res://resources/player/hand/off-hand/torch/torch_config.gd" id="1_6mdal"]
+
+[resource]
+script = ExtResource("1_6mdal")
+metadata/_custom_type_script = "uid://bjfurtmcb04dq"

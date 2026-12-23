@@ -1,4 +1,4 @@
-class_name sword_configurations
+class_name SwordConfigurations
 extends Resource
 
 # Important Variable to Export to inspector

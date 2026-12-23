@@ -1,4 +1,4 @@
-class_name projectile_based
+class_name ProjectileBased
 extends Resource
 
 @export var name: String

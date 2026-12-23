@@ -1,4 +1,5 @@
-class_name projectile_throwable
-extends projectile_based
+class_name ProjectileThrowable
+extends ProjectileBased
 
-@export var initial_velocity: int
+func trigger(_projectile: Node2D, _thrower: Node2D, _hit_position: Vector2) -> void:
+	push_warning("Override trigger() in a subclass.")
