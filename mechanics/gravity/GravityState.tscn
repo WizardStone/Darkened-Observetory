@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ctjd816yl76p4"]
+
+[ext_resource type="Script" uid="uid://dvvyajo34ya" path="res://mechanics/gravity/gravity_state.gd" id="1_x4755"]
+
+[node name="GravityState" type="Node" unique_id=1798208384]
+script = ExtResource("1_x4755")
