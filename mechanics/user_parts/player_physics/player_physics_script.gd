@@ -4,7 +4,7 @@ extends CharacterBody2D
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
 
-
+# Physics Function Loop
 func _physics_process(delta: float) -> void:
 	# Add the gravity for advanced gravity Flip
 	if not is_on_floor():
@@ -30,3 +30,8 @@ func _physics_process(delta: float) -> void:
 	
 	
 	move_and_slide()
+
+# Clean Gravity handling
+
+func flip_to_gravity():
+	pass
