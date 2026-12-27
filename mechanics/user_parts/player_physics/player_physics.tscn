@@ -10,6 +10,8 @@ size = Vector2(4, 4)
 size = Vector2(6, 9)
 
 [node name="Player" type="CharacterBody2D" unique_id=926277282]
+collision_layer = 2
+collision_mask = 13
 script = ExtResource("1_4vvlg")
 
 [node name="HeadCollide" type="CollisionShape2D" parent="." unique_id=694367877]
