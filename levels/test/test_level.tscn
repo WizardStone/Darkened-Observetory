@@ -1,3 +1,10 @@
 [gd_scene format=3 uid="uid://s2ra1ubwotd4"]
 
-[node name="TestLevel" type="Node2D" unique_id=337861915]
+[sub_resource type="TileSet" id="TileSet_nf3qt"]
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 0
+
+[node name="Room00" type="Node2D" unique_id=337861915]
+
+[node name="TerrainLayer" type="TileMapLayer" parent="." unique_id=1100633370]
+tile_set = SubResource("TileSet_nf3qt")
