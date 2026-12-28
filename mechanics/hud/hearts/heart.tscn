@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c00nrnsqns8t8"]
+
+[ext_resource type="Texture2D" uid="uid://rgfi447r5v8u" path="res://assets/HUD/hearts/heart_full.png" id="1_qqw3a"]
+[ext_resource type="Script" uid="uid://btkue5mclhaa5" path="res://mechanics/hud/hearts/heart_manager.gd" id="2_cqcyk"]
+
+[node name="Heart" type="TextureRect" unique_id=116447430]
+texture = ExtResource("1_qqw3a")
+script = ExtResource("2_cqcyk")
