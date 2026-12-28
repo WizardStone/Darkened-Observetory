@@ -31,3 +31,5 @@ texture = ExtResource("2_nntah")
 position = Vector2(0, 4.5)
 scale = Vector2(0.046875, 0.0703125)
 texture = ExtResource("2_nntah")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1498342819]
