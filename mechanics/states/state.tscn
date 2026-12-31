@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dv58furruxlcx"]
+
+[ext_resource type="Script" uid="uid://s51iyg4k8nhw" path="res://mechanics/states/state.gd" id="1_0m7vt"]
+[ext_resource type="PackedScene" uid="uid://ctjd816yl76p4" path="res://mechanics/gravity/gravity_state.tscn" id="1_lsulj"]
+
+[node name="State" type="Node" unique_id=1665748798]
+script = ExtResource("1_0m7vt")
+
+[node name="Gravity" parent="." unique_id=1798208384 instance=ExtResource("1_lsulj")]

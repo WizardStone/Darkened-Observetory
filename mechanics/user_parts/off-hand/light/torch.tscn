@@ -1,8 +1,23 @@
 [gd_scene format=3 uid="uid://cceistgro0hfv"]
 
-[ext_resource type="Texture2D" uid="uid://c816qownk8d7l" path="res://assets/light_cone.svg" id="1_h2687"]
+[ext_resource type="Script" uid="uid://ci1hmrwbmqj22" path="res://mechanics/user_parts/off-hand/light/torch_rotation.gd" id="1_xwkhu"]
+[ext_resource type="Texture2D" uid="uid://bbkvtsb3u1hl0" path="res://assets/lighting/torch_body.png" id="4_sjxpi"]
 
-[node name="Torch" type="Node2D" unique_id=808540748]
+[sub_resource type="Gradient" id="Gradient_xwkhu"]
+offsets = PackedFloat32Array(0, 0.22875817)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
 
-[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1275469078]
-texture = ExtResource("1_h2687")
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_5pmua"]
+gradient = SubResource("Gradient_xwkhu")
+fill = 3
+
+[node name="Torch" type="PointLight2D" unique_id=1048921998]
+texture = SubResource("GradientTexture2D_5pmua")
+script = ExtResource("1_xwkhu")
+metadata/_custom_type_script = "uid://b3pceob8jx4yk"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2124893086]
+position = Vector2(103.000015, 0)
+rotation = 3.1415927
+scale = Vector2(1.4695711, 1)
+texture = ExtResource("4_sjxpi")
