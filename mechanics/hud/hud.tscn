@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://dxso4adtcy6nu"]
+[gd_scene format=3 uid="uid://byqep5xsyc01q"]
 
-[ext_resource type="PackedScene" uid="uid://c00nrnsqns8t8" path="res://mechanics/hud/hearts/heart.tscn" id="1_l3ls0"]
+[ext_resource type="PackedScene" uid="uid://tjph1msci3px" path="res://mechanics/hud/hearts/heart.tscn" id="1_l3ls0"]
 [ext_resource type="Script" uid="uid://6vfj8y14b5um" path="res://mechanics/hud/hud_script.gd" id="1_ux77f"]
 
 [node name="HUD" type="Control" unique_id=706044769]
