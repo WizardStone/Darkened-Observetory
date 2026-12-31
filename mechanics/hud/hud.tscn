@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://byqep5xsyc01q"]
+
+[ext_resource type="PackedScene" uid="uid://tjph1msci3px" path="res://mechanics/hud/hearts/heart.tscn" id="1_l3ls0"]
+[ext_resource type="Script" uid="uid://6vfj8y14b5um" path="res://mechanics/hud/hud_script.gd" id="1_ux77f"]
+
+[node name="HUD" type="Control" unique_id=706044769]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ux77f")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=608624417]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -190.0
+offset_bottom = 105.0
+grow_horizontal = 0
+
+[node name="Panel" type="VBoxContainer" parent="MarginContainer" unique_id=372193260]
+layout_mode = 2
+
+[node name="HeartReadout" type="HBoxContainer" parent="MarginContainer/Panel" unique_id=1690617527]
+layout_mode = 2
+alignment = 1
+
+[node name="Heart" parent="MarginContainer/Panel/HeartReadout" unique_id=116447430 instance=ExtResource("1_l3ls0")]
+layout_mode = 2
+
+[node name="Heart2" parent="MarginContainer/Panel/HeartReadout" unique_id=1693291437 instance=ExtResource("1_l3ls0")]
+layout_mode = 2
+
+[node name="Heart3" parent="MarginContainer/Panel/HeartReadout" unique_id=31631947 instance=ExtResource("1_l3ls0")]
+layout_mode = 2
+
+[node name="Cooldown" type="HBoxContainer" parent="MarginContainer/Panel" unique_id=1380739178]
+layout_mode = 2
