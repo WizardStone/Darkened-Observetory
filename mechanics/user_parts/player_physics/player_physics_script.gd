@@ -8,9 +8,9 @@ const JUMP_VELOCITY = -400.0
 func _physics_process(delta: float) -> void:
 	# Add the gravity for advanced gravity Flip
 	if not is_on_floor():
-		velocity += get_gravity() * GravityState.get_direction() * delta
+		velocity += get_gravity() * State.Gravity.get_direction() * delta
 	# Sonfigure Ceiling and floor if Gravity is flipped
-	if GravityState.is_flipped:
+	if State.Gravity.is_flipped:
 		up_direction = Vector2.DOWN
 	else:
 		up_direction = Vector2.UP
@@ -30,6 +30,8 @@ func _physics_process(delta: float) -> void:
 	
 	
 	move_and_slide()
+
+
 
 # Clean Gravity handling
 
