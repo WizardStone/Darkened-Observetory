@@ -12,6 +12,8 @@ size = Vector2(4, 4)
 size = Vector2(6, 9)
 
 [node name="Player" type="CharacterBody2D" unique_id=926277282]
+collision_layer = 2
+collision_mask = 13
 script = ExtResource("1_4vvlg")
 
 [node name="HeadCollide" type="CollisionShape2D" parent="." unique_id=694367877]
@@ -31,13 +33,9 @@ texture = ExtResource("2_nntah")
 position = Vector2(0, 4.5)
 scale = Vector2(0.046875, 0.0703125)
 texture = ExtResource("2_nntah")
-<<<<<<< Updated upstream
-=======
-
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1498342819]
 
 [node name="Torch" parent="." unique_id=1048921998 instance=ExtResource("3_nntah")]
 position = Vector2(-13.999999, 4)
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("4_08u7p")
->>>>>>> Stashed changes
