@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://s2ra1ubwotd4"]
 
+[ext_resource type="Script" uid="uid://ddb0341wrkj1p" path="res://levels/test/test_level.gd" id="1_nuspp"]
 [ext_resource type="Texture2D" uid="uid://dnejf52fdorql" path="res://assets/terrain/basic_textures/floor.png" id="1_yxrjt"]
 [ext_resource type="Texture2D" uid="uid://54i6vlox3d0d" path="res://assets/terrain/basic_textures/full.png" id="2_gsrql"]
 [ext_resource type="Texture2D" uid="uid://c4dxgorm2s0ls" path="res://assets/terrain/basic_textures/corner.png" id="3_gsrql"]
@@ -34,7 +35,12 @@ sources/0 = SubResource("TileSetAtlasSource_jwhgt")
 sources/1 = SubResource("TileSetAtlasSource_nuspp")
 sources/2 = SubResource("TileSetAtlasSource_3l36l")
 
-[node name="Room00" type="Node2D" unique_id=337861915]
+[node name="Room00" type="Node2D" unique_id=1186051059]
+script = ExtResource("1_nuspp")
+top_right = Vector2(1152, 0)
+bottom_left = Vector2(0, 618)
+botton_right = Vector2(1152, 618)
+metadata/_custom_type_script = "uid://c0e7pldpyct46"
 
 [node name="TerrainLayer" type="TileMapLayer" parent="." unique_id=1100633370]
 position = Vector2(-1, 0)
